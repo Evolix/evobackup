@@ -305,9 +305,9 @@ setup_jail_chroot() {
     jail_rootfs_path=$(jail_rootfs_path "${jail_name}")
     jail_var_path=$(jail_var_path "${jail_name}")
 
-    mkdir --parents "${jail_rootfs_path}"
-    mkdir --parents "${jail_var_path}"
-    mkdir --parents "${jail_path}"/data
+    mkdir --mode=0700 --parents "${jail_rootfs_path}"
+    mkdir --mode=0700 --parents "${jail_var_path}"
+    mkdir --mode=0700 --parents "${jail_path}"/data
 
     passwd="${TPLDIR}/passwd"
     shadow="${TPLDIR}/shadow"

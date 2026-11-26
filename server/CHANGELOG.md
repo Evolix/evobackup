@@ -23,6 +23,7 @@ The **patch** part changes is incremented if multiple releases happen the same m
 
 ### Fixed
 
+* bkctld-init & includes(setup_jail_chroot): Ensure folders are created with restrictive permissions
 * munin-plugins: Ensure files are executables
 
 ### Security

@@ -16,8 +16,9 @@ incs_path=$(incs_path "${jail_name}")
 
 test -d "${jail_path}" && error "Skip jail '${jail_name}' : it already exists"
 
-# Create config, jails and incs directories
-mkdir --parents "${CONFDIR}" "${JAILDIR}" "${INCDIR}"
+# Ensure backup, config, jails and incs directories exists
+mkdir --mode=0700 --parents "${BACKUP_PARTITION}"
+mkdir --mode=0700 --parents "${CONFDIR}" "${JAILDIR}" "${INCDIR}"
 
 if is_btrfs "$(dirname "${JAILDIR}")" || is_btrfs "${JAILDIR}"; then
     btrfs_bin=$(command -v btrfs)
@@ -25,11 +26,12 @@ if is_btrfs "$(dirname "${JAILDIR}")" || is_btrfs "${JAILDIR}"; then
         error "btrfs not found. Please install btrfs-progs."
     fi
     ${btrfs_bin} subvolume create "${jail_path}"
+    chmod 0700 "${jail_path}"
 else
-    mkdir --parents "${jail_path}"
+    mkdir --mode=0700 --parents "${jail_path}"
 fi
 
-mkdir --parents "${incs_path}"
+mkdir --mode=0700 --parents "${incs_path}"
 
 setup_jail_chroot "${jail_name}"
 setup_jail_config "${jail_name}"
