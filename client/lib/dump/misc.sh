@@ -496,7 +496,7 @@ dump_server_state() {
 
         timeout_duration="5m"
         # shellcheck disable=SC2086
-        timeout ${timeout_duration} --kill-after=10s ${dump_cmd}
+        timeout --kill-after=10s ${timeout_duration} ${dump_cmd}
 
         local last_rc=$?
         # shellcheck disable=SC2086
