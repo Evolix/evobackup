@@ -75,7 +75,7 @@ The **patch** part changes is incremented if multiple releases happen the same m
 * bkctld-check-setup: Check if there is more than 1 unfinished inc operation
 * bkctld-inc: Save inc creation time
 * Directory /var/lib/bkctld to store internal bkctld informations
-* Munin plugins for bkctld [#64](https://gitea.evolix.org/evolix/evobackup/pulls/64)
+* Munin plugins for bkctld [#64](https://forge.evolix.net/evolix/evobackup/pulls/64)
 
 ### Changed
 
@@ -83,7 +83,7 @@ The **patch** part changes is incremented if multiple releases happen the same m
 * bkctld-inc: Inverted log message priorities (progress messages are notice, and start/finish are info)
 * bkctld-rm: Add log message at begining/end of operations
 * bkctld-rm: Inverted log message priorities (progress messages are notice, and start/finish are info)
-* bkctld-status: Disable padding for the last column [#54](https://gitea.evolix.org/evolix/evobackup/pulls/54) 
+* bkctld-status: Disable padding for the last column [#54](https://forge.evolix.net/evolix/evobackup/pulls/54) 
 
 ### Deprecated
 

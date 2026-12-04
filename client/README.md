@@ -37,7 +37,7 @@ To install, copy these files :
 
 To update, simply overwrite them, since their content should (must?) not be customized locally.
 
-There is also an [evobackup-client](https://gitea.evolix.org/evolix/ansible-roles/src/branch/unstable/evobackup-client) Ansible role to do this (and some other stuff) automatically.
+There is also an [evobackup-client](https://forge.evolix.net/evolix/ansible-roles/src/branch/unstable/evobackup-client) Ansible role to do this (and some other stuff) automatically.
 
 ## Usage
 
@@ -84,7 +84,7 @@ sync "${SYNC_NAME}" "SERVERS[@]" "RSYNC_INCLUDES[@]" "RSYNC_EXCLUDES[@]"
 
 By default, the `local_tasks()` function only:
 
-* executes [dump-server-state](https://gitea.evolix.org/evolix/dump-server-state) to put have a saved copy of a lot of information about the server
+* executes [dump-server-state](https://forge.evolix.net/evolix/dump-server-state) to put have a saved copy of a lot of information about the server
 * saves a traceroute to some key network endpoints (using the `dump_traceroute()` function)
 
 You can enable (by uncommenting) as many _dump_ functions as you want.

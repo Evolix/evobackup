@@ -15,10 +15,10 @@ Don't forget to `systemctl restart munin-node`
 ## Manual/Quick Deploy
 
 ~~~
-wget https://gitea.evolix.org/evolix/evobackup/raw/branch/master/server/misc/munin-plugin/bkctld_incs -O /etc/munin/plugins/bkctld_incs
-wget https://gitea.evolix.org/evolix/evobackup/raw/branch/master/server/misc/munin-plugin/bkctld_jails -O /etc/munin/plugins/bkctld_jails
-wget https://gitea.evolix.org/evolix/evobackup/raw/branch/master/server/misc/munin-plugin/bkctld_ops -O /etc/munin/plugins/bkctld_ops
-wget https://gitea.evolix.org/evolix/evobackup/raw/branch/master/server/misc/munin-plugin/bkctld_rsyncs -O /etc/munin/plugins/bkctld_rsyncs
+wget https://forge.evolix.net/evolix/evobackup/raw/branch/master/server/misc/munin-plugin/bkctld_incs -O /etc/munin/plugins/bkctld_incs
+wget https://forge.evolix.net/evolix/evobackup/raw/branch/master/server/misc/munin-plugin/bkctld_jails -O /etc/munin/plugins/bkctld_jails
+wget https://forge.evolix.net/evolix/evobackup/raw/branch/master/server/misc/munin-plugin/bkctld_ops -O /etc/munin/plugins/bkctld_ops
+wget https://forge.evolix.net/evolix/evobackup/raw/branch/master/server/misc/munin-plugin/bkctld_rsyncs -O /etc/munin/plugins/bkctld_rsyncs
 chmod 755 /etc/munin/plugins/bkctld_*
 
 echo "[bkctld_*]

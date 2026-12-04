@@ -112,7 +112,7 @@ clone the evobackup repository and read the **CLIENT CONFIGURATION**
 section of the manual.
 
 ~~~
-git clone https://gitea.evolix.org/evolix/evobackup.git
+git clone https://forge.evolix.net/evolix/evobackup.git
 cd evobackup
 man ./docs/bkctld.8
 ~~~

@@ -9,7 +9,7 @@ The install documentation is [here](https://intra.evolix.net/OutilsInternes/bkct
 Warning: `cp`-ing the files without `-n` or `-i` will replace existing files !
 
 ~~~
-# git clone https://gitea.evolix.org/evolix/evobackup.git
+# git clone https://forge.evolix.net/evolix/evobackup.git
 # cd evobackup
 # cp server/bkctld /usr/local/sbin/
 # mkdir -p /usr/local/lib/bkctld
