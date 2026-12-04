@@ -160,6 +160,8 @@ sync() {
     local -a rsync_includes=("${!3}")
     local -a rsync_excludes=("${!4}")
 
+    local -a RSYNC_IGNORE_ERR='^((file|directory) has vanished: |rsync warning: some files vanished before they could be transferred)'
+
     ## Initialize variable to store SSH connection errors
     declare -a SSH_ERRORS=()
 
@@ -303,7 +305,7 @@ sync() {
     log "SYNC_TASKS - sync=${sync_name}: Rsync main command : ${rsync_bin} ${rsync_main_args[*]}"
 
     # … execute it
-    ${rsync_bin} "${rsync_main_args[@]}"
+    ${rsync_bin} "${rsync_main_args[@]}" 2> >(grep -Ev "$RSYNC_IGNORE_ERR" >&2)
 
     rsync_main_rc=$?
 
