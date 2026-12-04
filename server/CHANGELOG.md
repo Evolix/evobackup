@@ -15,6 +15,8 @@ The **patch** part changes is incremented if multiple releases happen the same m
 
 ### Changed
 
+* bkctld-check-jails: Use mtime of canary file (when available) in the check
+
 ### Deprecated
 
 ### Removed
