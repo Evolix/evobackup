@@ -15,6 +15,8 @@ The **patch** part changes is incremented if multiple releases happen the same m
 
 ### Changed
 
+* Use rsync-no-vanished if available
+
 ### Deprecated
 
 ### Removed
